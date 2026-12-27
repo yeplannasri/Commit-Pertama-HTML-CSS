@@ -1,9 +1,10 @@
-ul {color: blue;
-    font-weight: 900; /* Hapus 'px' */
+nav a {
+    color: red;
+    font-weight: 900;
     font-family: Arial, Helvetica, sans-serif;
-    font-size: 20px;
-    display: flex;
-    justify-content: flex-end;
+    font-size: 15px;
+    display: inline-block;
+    justify-content: right;
     gap: 50px;
     margin-top: 20px;
     list-style: none;
